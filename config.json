@@ -1,0 +1,2081 @@
+{
+  "bookId": "marsianin",
+  "bookTitle": "Марсианин",
+  "bookAuthor": "Энди Вейер",
+  "totalDurationSec": 4031.76,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Раздел 0. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 295.99,
+      "audio": "media/chapters/ch00.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Рабочий стол программиста"
+        },
+        {
+          "time": 5.52,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Инженерная задача на бумаге"
+        },
+        {
+          "time": 11.42,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Расчёт пилотируемой экспедиции"
+        },
+        {
+          "time": 16.82,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Схема топлива и воды"
+        },
+        {
+          "time": 26.44,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Силуэт одинокого ботаника"
+        },
+        {
+          "time": 36.26,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Главы в личном блоге"
+        },
+        {
+          "time": 44.92,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Сообщество читателей-инженеров"
+        },
+        {
+          "time": 55.5,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Редактура формул и шлюзов"
+        },
+        {
+          "time": 66.68,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Электронная книга"
+        },
+        {
+          "time": 78.9,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Быстрый взлёт популярности"
+        },
+        {
+          "time": 85.6,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Бумажное издание романа"
+        },
+        {
+          "time": 95.26,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Поддержка космонавтов"
+        },
+        {
+          "time": 101.44,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Наследие «Аполлона»"
+        },
+        {
+          "time": 106.6,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Кинопроектор и плёнка"
+        },
+        {
+          "time": 112.24,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Свежий воздух честной физики"
+        },
+        {
+          "time": 119.6,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Инструменты мастера"
+        },
+        {
+          "time": 125.72,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Чтение до рассвета"
+        },
+        {
+          "time": 132.42,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Спокойствие управляемого мира"
+        },
+        {
+          "time": 137.58,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Две научные уступки"
+        },
+        {
+          "time": 144.74,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Пылевая буря на равнине"
+        },
+        {
+          "time": 157.14,
+          "src": "media/slides/ch00_021.webp",
+          "title": "Невидимые солнечные лучи"
+        },
+        {
+          "time": 167.64,
+          "src": "media/slides/ch00_022.webp",
+          "title": "Борьба ума и ремесла"
+        },
+        {
+          "time": 175.36,
+          "src": "media/slides/ch00_023.webp",
+          "title": "Пустынный горизонт"
+        },
+        {
+          "time": 182.76,
+          "src": "media/slides/ch00_024.webp",
+          "title": "Единственный житель планеты"
+        },
+        {
+          "time": 190.08,
+          "src": "media/slides/ch00_025.webp",
+          "title": "Тёплое посвящение семье"
+        },
+        {
+          "time": 204.4,
+          "src": "media/slides/ch00_026.webp",
+          "title": "Живая земная интонация"
+        },
+        {
+          "time": 212.68,
+          "src": "media/slides/ch00_027.webp",
+          "title": "Три символа выживания"
+        },
+        {
+          "time": 219.42,
+          "src": "media/slides/ch00_028.webp",
+          "title": "Вопрос о внутренней опоре"
+        },
+        {
+          "time": 227.32,
+          "src": "media/slides/ch00_029.webp",
+          "title": "Безразличная реальность"
+        },
+        {
+          "time": 233.44,
+          "src": "media/slides/ch00_030.webp",
+          "title": "Опора, броня или иллюзия"
+        },
+        {
+          "time": 243.0,
+          "src": "media/slides/ch00_031.webp",
+          "title": "Диалог двух голосов"
+        },
+        {
+          "time": 251.46,
+          "src": "media/slides/ch00_032.webp",
+          "title": "Детали и расчёты"
+        },
+        {
+          "time": 261.26,
+          "src": "media/slides/ch00_033.webp",
+          "title": "Пауза для смысла"
+        },
+        {
+          "time": 272.74,
+          "src": "media/slides/ch00_034.webp",
+          "title": "Круги размышления"
+        },
+        {
+          "time": 287.22,
+          "src": "media/slides/ch00_035.webp",
+          "title": "Надвигается буря"
+        }
+      ],
+      "questions": [],
+      "circles": []
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Шестой сол: остаться на мёртвой планете",
+      "shortTitle": "Шестой сол: остаться на мёртвой планете",
+      "duration": 327.57,
+      "audio": "media/chapters/ch01.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "База в начале шестого сола"
+        },
+        {
+          "time": 4.56,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Начало катастрофы"
+        },
+        {
+          "time": 11.46,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Стена пыли"
+        },
+        {
+          "time": 15.26,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Песок сечёт технику"
+        },
+        {
+          "time": 22.8,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Астронавты пережидают бурю"
+        },
+        {
+          "time": 30.22,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Приказ прервать миссию"
+        },
+        {
+          "time": 41.98,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Прорыв сквозь бурю"
+        },
+        {
+          "time": 44.96,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Срыв спутниковой тарелки"
+        },
+        {
+          "time": 54.4,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Удар антенны в скафандр"
+        },
+        {
+          "time": 63.46,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Падение в песок"
+        },
+        {
+          "time": 68.3,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Протянутая рука в буре"
+        },
+        {
+          "time": 77.6,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Тишина после бури"
+        },
+        {
+          "time": 86.32,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Кислородная тревога"
+        },
+        {
+          "time": 92.38,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Заклиненная антенна"
+        },
+        {
+          "time": 106.4,
+          "src": "media/slides/ch01_015.webp",
+          "title": "Чистый кислород в скафандре"
+        },
+        {
+          "time": 114.1,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Заклейка пробоины смолой"
+        },
+        {
+          "time": 123.68,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Пустая стартовая площадка"
+        },
+        {
+          "time": 132.92,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Разбитый биомонитор"
+        },
+        {
+          "time": 143.56,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Швы внутри модуля"
+        },
+        {
+          "time": 150.22,
+          "src": "media/slides/ch01_020.webp",
+          "title": "Абсолютная тишина вокруг"
+        },
+        {
+          "time": 155.44,
+          "src": "media/slides/ch01_021.webp",
+          "title": "Первая запись в журнале"
+        },
+        {
+          "time": 164.94,
+          "src": "media/slides/ch01_022.webp",
+          "title": "Порог одиночества"
+        },
+        {
+          "time": 166.42,
+          "src": "media/slides/ch01_023.webp",
+          "title": "Безмолвные законы физики"
+        },
+        {
+          "time": 180.52,
+          "src": "media/slides/ch01_024.webp",
+          "title": "Вопрос Круга 1"
+        },
+        {
+          "time": 193.6,
+          "src": "media/slides/ch01_025.webp",
+          "title": "Утро седьмого сола"
+        },
+        {
+          "time": 201.34,
+          "src": "media/slides/ch01_026.webp",
+          "title": "Подсчёт рационов"
+        },
+        {
+          "time": 208.88,
+          "src": "media/slides/ch01_027.webp",
+          "title": "Чистка солнечных панелей"
+        },
+        {
+          "time": 216.08,
+          "src": "media/slides/ch01_028.webp",
+          "title": "Расстояние до Арес-4"
+        },
+        {
+          "time": 226.66,
+          "src": "media/slides/ch01_029.webp",
+          "title": "Ампулы морфина в аптечке"
+        },
+        {
+          "time": 239.7,
+          "src": "media/slides/ch01_030.webp",
+          "title": "Первая цель — починить радио"
+        },
+        {
+          "time": 245.98,
+          "src": "media/slides/ch01_031.webp",
+          "title": "Холодные цифры и выбор"
+        },
+        {
+          "time": 261.6,
+          "src": "media/slides/ch01_032.webp",
+          "title": "Вопрос Круга 2"
+        },
+        {
+          "time": 274.78,
+          "src": "media/slides/ch01_033.webp",
+          "title": "Письмо улетевшему экипажу"
+        },
+        {
+          "time": 288.48,
+          "src": "media/slides/ch01_034.webp",
+          "title": "Снятие вины с товарищей"
+        },
+        {
+          "time": 300.44,
+          "src": "media/slides/ch01_035.webp",
+          "title": "Командир Льюис в тишине"
+        },
+        {
+          "time": 306.86,
+          "src": "media/slides/ch01_036.webp",
+          "title": "Ответственность и вина"
+        },
+        {
+          "time": 315.1,
+          "src": "media/slides/ch01_037.webp",
+          "title": "Вопрос Круга 3"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c01_ch01_0",
+          "shortsCode": "Круг 1",
+          "time": 165.14,
+          "question": "Почему в книге нет злодея — и страшнее ли безразличная планета, чем враг?",
+          "anchor": "Остановимся на этом пороге. Заметьте: в этой истории нет ни…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c02_ch01_1",
+          "shortsCode": "Круг 2",
+          "time": 246.18,
+          "question": "Что сильнее: обстоятельства непреодолимой силы или внутренний выбор человека — и откуда берётся воля на Сол 6?",
+          "anchor": "Вот момент, от которого невозможно отвести взгляд. Цифры прямо предсказывают…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c03_ch01_2",
+          "shortsCode": "Круг 3",
+          "time": 307.06,
+          "question": "Почему Уотни сразу прощает экипаж («вы не виноваты») — и чем ответственность отличается от вины?",
+          "anchor": "Подумайте об этом: его только что бросили умирать в пустыне…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Картошка, огонь и ужас пустыни",
+      "shortTitle": "Картошка, огонь и ужас пустыни",
+      "duration": 326.11,
+      "audio": "media/chapters/ch02.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Безуспешные поиски тарелки"
+        },
+        {
+          "time": 3.94,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Ботаник на Марсе"
+        },
+        {
+          "time": 10.46,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Дефицит тысячи дней еды"
+        },
+        {
+          "time": 15.46,
+          "src": "media/slides/ch02_004.webp",
+          "title": "Превращение модуля в ферму"
+        },
+        {
+          "time": 20.88,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Таскание марсианского песка"
+        },
+        {
+          "time": 26.68,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Грядки на полу и койках"
+        },
+        {
+          "time": 38.56,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Оживление почвы"
+        },
+        {
+          "time": 53.72,
+          "src": "media/slides/ch02_008.webp",
+          "title": "Двенадцать картофелин"
+        },
+        {
+          "time": 63.38,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Посадка клубней"
+        },
+        {
+          "time": 72.48,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Сухая почва без воды"
+        },
+        {
+          "time": 77.28,
+          "src": "media/slides/ch02_011.webp",
+          "title": "Вода из ракетного топлива"
+        },
+        {
+          "time": 86.08,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Топливные баки посадки"
+        },
+        {
+          "time": 93.8,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Сжигание гидразина в модуле"
+        },
+        {
+          "time": 103.38,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Поиск источника огня"
+        },
+        {
+          "time": 109.54,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Деревянный крест Мартинеса"
+        },
+        {
+          "time": 115.8,
+          "src": "media/slides/ch02_016.webp",
+          "title": "Тонкие деревянные лучины"
+        },
+        {
+          "time": 125.78,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Тропики внутри модуля"
+        },
+        {
+          "time": 131.02,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Пропавшие шестьдесят литров"
+        },
+        {
+          "time": 136.32,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Лишний водород в воздухе"
+        },
+        {
+          "time": 145.84,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Эвакуация рассады в ровер"
+        },
+        {
+          "time": 152.3,
+          "src": "media/slides/ch02_021.webp",
+          "title": "Выжигание водорода вспышками"
+        },
+        {
+          "time": 158.82,
+          "src": "media/slides/ch02_022.webp",
+          "title": "Взрыв водорода в модуле"
+        },
+        {
+          "time": 164.9,
+          "src": "media/slides/ch02_023.webp",
+          "title": "Поиск воздуха после взрыва"
+        },
+        {
+          "time": 176.44,
+          "src": "media/slides/ch02_024.webp",
+          "title": "Утренний разбор ошибки"
+        },
+        {
+          "time": 186.14,
+          "src": "media/slides/ch02_025.webp",
+          "title": "Бактерии живы под микроскопом"
+        },
+        {
+          "time": 196.94,
+          "src": "media/slides/ch02_026.webp",
+          "title": "Юмор и музыка семидесятых"
+        },
+        {
+          "time": 215.82,
+          "src": "media/slides/ch02_027.webp",
+          "title": "Выезд за плутонием"
+        },
+        {
+          "time": 225.7,
+          "src": "media/slides/ch02_028.webp",
+          "title": "Цель — зарытый РИТЭГ"
+        },
+        {
+          "time": 239.32,
+          "src": "media/slides/ch02_029.webp",
+          "title": "Модуль скрылся за горизонтом"
+        },
+        {
+          "time": 247.72,
+          "src": "media/slides/ch02_030.webp",
+          "title": "Ощущение полной пустоты"
+        },
+        {
+          "time": 261.26,
+          "src": "media/slides/ch02_031.webp",
+          "title": "Отсечение паники за рулём"
+        },
+        {
+          "time": 275.92,
+          "src": "media/slides/ch02_032.webp",
+          "title": "Раскопки цилиндра у флага"
+        },
+        {
+          "time": 281.76,
+          "src": "media/slides/ch02_033.webp",
+          "title": "Жара в кабине ровера"
+        },
+        {
+          "time": 293.7,
+          "src": "media/slides/ch02_034.webp",
+          "title": "За ширмой весёлого инженера"
+        },
+        {
+          "time": 304.08,
+          "src": "media/slides/ch02_035.webp",
+          "title": "Вопрос о самоиронии"
+        },
+        {
+          "time": 310.88,
+          "src": "media/slides/ch02_036.webp",
+          "title": "Вопрос Круга 4: броня или анестезия"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c04_ch02_0",
+          "shortsCode": "Круг 4",
+          "time": 293.9,
+          "question": "Где граница между спасительной компартментализацией (юмор и фокус на деле) и эмоциональной анестезией?",
+          "anchor": "В этой поездке мы на мгновение заглядываем за ширму весёлого…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Три часа ночи в Хьюстоне",
+      "shortTitle": "Три часа ночи в Хьюстоне",
+      "duration": 332.74,
+      "audio": "media/chapters/ch03.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Панихида на Земле"
+        },
+        {
+          "time": 13.38,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Венкат в своём кабинете"
+        },
+        {
+          "time": 22.82,
+          "src": "media/slides/ch03_003.webp",
+          "title": "План оценки техники"
+        },
+        {
+          "time": 29.38,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Разговор Венката и Тедди"
+        },
+        {
+          "time": 35.8,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Спор из-за открытых снимков"
+        },
+        {
+          "time": 50.42,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Аргумент для конгресса"
+        },
+        {
+          "time": 57.92,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Ночная смена в SatCon"
+        },
+        {
+          "time": 74.36,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Семнадцать снимков равнины"
+        },
+        {
+          "time": 79.02,
+          "src": "media/slides/ch03_009.webp",
+          "title": "Исчезновение тела на снимке"
+        },
+        {
+          "time": 90.46,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Чистые батареи и палатки"
+        },
+        {
+          "time": 101.02,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Проверка журналов миссии"
+        },
+        {
+          "time": 115.84,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Экстренный звонок Венкату"
+        },
+        {
+          "time": 122.96,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Венкат приезжает ночью"
+        },
+        {
+          "time": 128.48,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Улики на экране"
+        },
+        {
+          "time": 139.28,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Слёзы облегчения Минди"
+        },
+        {
+          "time": 146.2,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Минди среди руководителей"
+        },
+        {
+          "time": 157.32,
+          "src": "media/slides/ch03_017.webp",
+          "title": "Поворотный момент ночи"
+        },
+        {
+          "time": 179.32,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Вопрос Круга 6"
+        },
+        {
+          "time": 196.76,
+          "src": "media/slides/ch03_019.webp",
+          "title": "Утреннее совещание у Тедди"
+        },
+        {
+          "time": 209.1,
+          "src": "media/slides/ch03_020.webp",
+          "title": "Развёрнутый ровер на снимке"
+        },
+        {
+          "time": 222.26,
+          "src": "media/slides/ch03_021.webp",
+          "title": "Главная новость утра"
+        },
+        {
+          "time": 229.16,
+          "src": "media/slides/ch03_022.webp",
+          "title": "Трезвый прогноз директора"
+        },
+        {
+          "time": 249.82,
+          "src": "media/slides/ch03_023.webp",
+          "title": "Запрет говорить экипажу"
+        },
+        {
+          "time": 257.3,
+          "src": "media/slides/ch03_024.webp",
+          "title": "Десять месяцев на борту"
+        },
+        {
+          "time": 269.8,
+          "src": "media/slides/ch03_025.webp",
+          "title": "Протест Митча Хендерсона"
+        },
+        {
+          "time": 284.14,
+          "src": "media/slides/ch03_026.webp",
+          "title": "Спор за команду"
+        },
+        {
+          "time": 291.06,
+          "src": "media/slides/ch03_027.webp",
+          "title": "Стена отказа"
+        },
+        {
+          "time": 297.32,
+          "src": "media/slides/ch03_028.webp",
+          "title": "Гнев Митча"
+        },
+        {
+          "time": 301.28,
+          "src": "media/slides/ch03_029.webp",
+          "title": "Право дозировать правду"
+        },
+        {
+          "time": 310.42,
+          "src": "media/slides/ch03_030.webp",
+          "title": "Вопрос Круга 5"
+        },
+        {
+          "time": 324.6,
+          "src": "media/slides/ch03_031.webp",
+          "title": "Жалость и человечность"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c06_ch03_0",
+          "shortsCode": "Круг 6",
+          "time": 157.52,
+          "question": "Что делает «незаметного человека» в большой системе незаменимым — и почему спасение начинается с того, кто честно отработал свою смену?",
+          "anchor": "Задержимся здесь — это круг номер шесть. Судьбу миссии за…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c05_ch03_1",
+          "shortsCode": "Круг 5",
+          "time": 301.48,
+          "question": "Имеет ли руководитель право дозировать правду ради дела — и можно ли называть жалость человечностью?",
+          "anchor": "Вот здесь открывается круг номер пять. Имеет ли руководитель право…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Антенна поворачивается к Земле",
+      "shortTitle": "Антенна поворачивается к Земле",
+      "duration": 330.01,
+      "audio": "media/chapters/ch04.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Венкат проводит линию на карте"
+        },
+        {
+          "time": 10.06,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Ровер выходит в далёкий путь"
+        },
+        {
+          "time": 27.62,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Тесная жаркая кабина"
+        },
+        {
+          "time": 44.36,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Ориентирование по Фобосу"
+        },
+        {
+          "time": 50.94,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Прогулка у ровера"
+        },
+        {
+          "time": 57.36,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Мысли о друзьях"
+        },
+        {
+          "time": 72.64,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Холмы-близнецы и зонд"
+        },
+        {
+          "time": 83.28,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Раскопки и трос из брезента"
+        },
+        {
+          "time": 93.0,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Четырёхметровая каменная рампа"
+        },
+        {
+          "time": 104.4,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Возвращение с трофеем"
+        },
+        {
+          "time": 109.56,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Радость и подключение питания"
+        },
+        {
+          "time": 121.24,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Поворот антенны к Земле"
+        },
+        {
+          "time": 132.48,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Сигнал пойман"
+        },
+        {
+          "time": 139.68,
+          "src": "media/slides/ch04_014.webp",
+          "title": "Ожидание триумфа"
+        },
+        {
+          "time": 150.56,
+          "src": "media/slides/ch04_015.webp",
+          "title": "Слёзы в картофельной грязи"
+        },
+        {
+          "time": 159.16,
+          "src": "media/slides/ch04_016.webp",
+          "title": "Конец полного одиночества"
+        },
+        {
+          "time": 169.96,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Трещина одиночества"
+        },
+        {
+          "time": 174.6,
+          "src": "media/slides/ch04_018.webp",
+          "title": "Вопрос Круга 7"
+        },
+        {
+          "time": 186.04,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Важнее гарантии спасения"
+        },
+        {
+          "time": 200.96,
+          "src": "media/slides/ch04_020.webp",
+          "title": "Круг шестнадцатеричных табличек"
+        },
+        {
+          "time": 216.84,
+          "src": "media/slides/ch04_021.webp",
+          "title": "Царапанье букв на песке"
+        },
+        {
+          "time": 225.66,
+          "src": "media/slides/ch04_022.webp",
+          "title": "Взлом прошивки и связь"
+        },
+        {
+          "time": 237.38,
+          "src": "media/slides/ch04_023.webp",
+          "title": "Живой текстовый чат"
+        },
+        {
+          "time": 240.1,
+          "src": "media/slides/ch04_024.webp",
+          "title": "Главное зрелище планеты"
+        },
+        {
+          "time": 247.96,
+          "src": "media/slides/ch04_025.webp",
+          "title": "Телепередачи о Марке"
+        },
+        {
+          "time": 262.58,
+          "src": "media/slides/ch04_026.webp",
+          "title": "Шутливый снимок в скафандре"
+        },
+        {
+          "time": 269.38,
+          "src": "media/slides/ch04_027.webp",
+          "title": "Вопрос о товарищах"
+        },
+        {
+          "time": 276.9,
+          "src": "media/slides/ch04_028.webp",
+          "title": "Признание Венката"
+        },
+        {
+          "time": 282.96,
+          "src": "media/slides/ch04_029.webp",
+          "title": "Гнев Уотни в прямом эфире"
+        },
+        {
+          "time": 289.24,
+          "src": "media/slides/ch04_030.webp",
+          "title": "Отказ от роли телегероя"
+        },
+        {
+          "time": 301.76,
+          "src": "media/slides/ch04_031.webp",
+          "title": "Беда как мировое телешоу"
+        },
+        {
+          "time": 310.98,
+          "src": "media/slides/ch04_032.webp",
+          "title": "Вопрос Круга 8"
+        },
+        {
+          "time": 318.22,
+          "src": "media/slides/ch04_033.webp",
+          "title": "Живая связь со своими"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c07_ch04_0",
+          "shortsCode": "Круг 7",
+          "time": 170.16,
+          "question": "Почему Уотни разрыдался в грязи, когда антенна повернулась к Земле, хотя ждал от себя триумфа?",
+          "anchor": "Остановимся в этой точке — перед нами круг номер семь.…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c08_ch04_1",
+          "shortsCode": "Круг 8",
+          "time": 301.96,
+          "question": "Когда чужая беда становится мировым телешоу — поддерживает ли человека «взгляд миллионов» или превращает его в объект?",
+          "anchor": "И это круг номер восемь. Когда чужая беда становится мировым…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Взрыв шлюза и гибель «Ириса»",
+      "shortTitle": "Взрыв шлюза и гибель «Ириса»",
+      "duration": 330.87,
+      "audio": "media/chapters/ch05.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Возвращение к шестому солу"
+        },
+        {
+          "time": 7.88,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Тёплое утро экипажа"
+        },
+        {
+          "time": 17.14,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Удар пылевой бури"
+        },
+        {
+          "time": 21.0,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Исчезновение Уотни в буре"
+        },
+        {
+          "time": 31.68,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Командир Льюис ищет вслепую"
+        },
+        {
+          "time": 40.66,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Крен взлётного модуля"
+        },
+        {
+          "time": 50.28,
+          "src": "media/slides/ch05_007.webp",
+          "title": "Тишина на орбите"
+        },
+        {
+          "time": 61.76,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Голосовое сообщение Митча"
+        },
+        {
+          "time": 72.02,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Оцепенение командира Льюис"
+        },
+        {
+          "time": 87.18,
+          "src": "media/slides/ch05_010.webp",
+          "title": "Светлая полоса на Марсе"
+        },
+        {
+          "time": 95.94,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Скрытая усталость ткани"
+        },
+        {
+          "time": 115.68,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Надрыв полотна первого шлюза"
+        },
+        {
+          "time": 125.32,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Выстрел оторванного шлюза"
+        },
+        {
+          "time": 135.06,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Треснувшее стекло шлема"
+        },
+        {
+          "time": 142.5,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Сдувшийся купол базы вдалеке"
+        },
+        {
+          "time": 150.74,
+          "src": "media/slides/ch05_016.webp",
+          "title": "Аудиолог в реальном времени"
+        },
+        {
+          "time": 168.82,
+          "src": "media/slides/ch05_017.webp",
+          "title": "Возвращение самообладания"
+        },
+        {
+          "time": 175.94,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Поиск трещины по дыму"
+        },
+        {
+          "time": 188.48,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Заплатка из рукава на шлем"
+        },
+        {
+          "time": 198.56,
+          "src": "media/slides/ch05_020.webp",
+          "title": "Перекатывание шлюза к базе"
+        },
+        {
+          "time": 213.56,
+          "src": "media/slides/ch05_021.webp",
+          "title": "Погибшая ферма"
+        },
+        {
+          "time": 226.36,
+          "src": "media/slides/ch05_022.webp",
+          "title": "Приговор по запасам еды"
+        },
+        {
+          "time": 230.16,
+          "src": "media/slides/ch05_023.webp",
+          "title": "Сборка грузового зонда Ирис"
+        },
+        {
+          "time": 241.24,
+          "src": "media/slides/ch05_024.webp",
+          "title": "Риск директора Тедди Сандерса"
+        },
+        {
+          "time": 255.1,
+          "src": "media/slides/ch05_025.webp",
+          "title": "Старт ракеты с зондом Ирис"
+        },
+        {
+          "time": 262.84,
+          "src": "media/slides/ch05_026.webp",
+          "title": "Авария при включении ступени"
+        },
+        {
+          "time": 281.32,
+          "src": "media/slides/ch05_027.webp",
+          "title": "Гибель зонда над океаном"
+        },
+        {
+          "time": 286.28,
+          "src": "media/slides/ch05_028.webp",
+          "title": "Шок в центре управления"
+        },
+        {
+          "time": 296.72,
+          "src": "media/slides/ch05_029.webp",
+          "title": "Вопрос с Марса"
+        },
+        {
+          "time": 306.44,
+          "src": "media/slides/ch05_030.webp",
+          "title": "На дне катастрофы"
+        },
+        {
+          "time": 317.2,
+          "src": "media/slides/ch05_031.webp",
+          "title": "Решающая развилка"
+        },
+        {
+          "time": 322.94,
+          "src": "media/slides/ch05_032.webp",
+          "title": "Сказать приговору нет"
+        }
+      ],
+      "questions": [],
+      "circles": []
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Проект «Элронд» и бунт на «Гермесе»",
+      "shortTitle": "Проект «Элронд» и бунт на «Гермесе»",
+      "duration": 334.85,
+      "audio": "media/chapters/ch06.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Тишина после гибели зонда"
+        },
+        {
+          "time": 4.54,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Расчёты в Пекине"
+        },
+        {
+          "time": 14.8,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Сверхтяжёлая ракета в ангаре"
+        },
+        {
+          "time": 27.12,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Прямой звонок учёного учёному"
+        },
+        {
+          "time": 47.74,
+          "src": "media/slides/ch06_005.webp",
+          "title": "Короткое согласие Тедди"
+        },
+        {
+          "time": 55.94,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Гонка за двадцать восемь дней"
+        },
+        {
+          "time": 71.98,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Ударная посадка без парашютов"
+        },
+        {
+          "time": 86.42,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Появление Рича Пёрнелла"
+        },
+        {
+          "time": 103.72,
+          "src": "media/slides/ch06_009.webp",
+          "title": "Расчёт гравитационного манёвра"
+        },
+        {
+          "time": 116.2,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Гравитационная праща у Земли"
+        },
+        {
+          "time": 132.86,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Закрытое совещание Элронд"
+        },
+        {
+          "time": 144.96,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Вето Тедди Сандерса"
+        },
+        {
+          "time": 151.64,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Шесть жизней против одной"
+        },
+        {
+          "time": 167.6,
+          "src": "media/slides/ch06_014.webp",
+          "title": "Хлопок дверью"
+        },
+        {
+          "time": 176.4,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Личные письма с Марса"
+        },
+        {
+          "time": 187.82,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Просьба к лучшему другу"
+        },
+        {
+          "time": 202.58,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Письмо со странной картинкой"
+        },
+        {
+          "time": 211.58,
+          "src": "media/slides/ch06_018.webp",
+          "title": "Скрытые формулы манёвра"
+        },
+        {
+          "time": 222.14,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Военный совет на борту"
+        },
+        {
+          "time": 233.26,
+          "src": "media/slides/ch06_020.webp",
+          "title": "Цена мятежа"
+        },
+        {
+          "time": 243.04,
+          "src": "media/slides/ch06_021.webp",
+          "title": "Единогласное согласие"
+        },
+        {
+          "time": 262.62,
+          "src": "media/slides/ch06_022.webp",
+          "title": "Первые улыбки за месяцы"
+        },
+        {
+          "time": 272.4,
+          "src": "media/slides/ch06_023.webp",
+          "title": "Разворот корабля"
+        },
+        {
+          "time": 282.56,
+          "src": "media/slides/ch06_024.webp",
+          "title": "Столкновение Тедди и Митча"
+        },
+        {
+          "time": 301.64,
+          "src": "media/slides/ch06_025.webp",
+          "title": "Узел десятого круга"
+        },
+        {
+          "time": 309.94,
+          "src": "media/slides/ch06_026.webp",
+          "title": "Вопрос Круга 10: счёт или бунт"
+        },
+        {
+          "time": 322.12,
+          "src": "media/slides/ch06_027.webp",
+          "title": "Согласие каждого по совести"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c10_ch06_0",
+          "shortsCode": "Круг 10",
+          "time": 301.84,
+          "question": "Прав ли Тедди, запрещая рисковать шестью жизнями ради одной, — или прав экипаж, идущий на бунт?",
+          "anchor": "Остановимся в этой точке — перед нами один из самых…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. Тишина без связи и реальная цена верности",
+      "shortTitle": "Тишина без связи и реальная цена верности",
+      "duration": 361.9,
+      "audio": "media/chapters/ch07.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "Радость от новости о развороте"
+        },
+        {
+          "time": 12.26,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Пролёт мимо Марса"
+        },
+        {
+          "time": 17.4,
+          "src": "media/slides/ch07_003.webp",
+          "title": "Три тысячи двести километров"
+        },
+        {
+          "time": 26.98,
+          "src": "media/slides/ch07_004.webp",
+          "title": "Переделка ровера в прицеп"
+        },
+        {
+          "time": 39.8,
+          "src": "media/slides/ch07_005.webp",
+          "title": "Семьсот шестьдесят отверстий"
+        },
+        {
+          "time": 51.46,
+          "src": "media/slides/ch07_006.webp",
+          "title": "Опасная бытовая ошибка"
+        },
+        {
+          "time": 68.16,
+          "src": "media/slides/ch07_007.webp",
+          "title": "Разряд в девять ампер"
+        },
+        {
+          "time": 88.8,
+          "src": "media/slides/ch07_008.webp",
+          "title": "Тишина после потери связи"
+        },
+        {
+          "time": 93.32,
+          "src": "media/slides/ch07_009.webp",
+          "title": "Горькая самоирония"
+        },
+        {
+          "time": 107.4,
+          "src": "media/slides/ch07_010.webp",
+          "title": "Послание камнями азбукой Морзе"
+        },
+        {
+          "time": 123.32,
+          "src": "media/slides/ch07_011.webp",
+          "title": "Самодельная энергосистема"
+        },
+        {
+          "time": 141.84,
+          "src": "media/slides/ch07_012.webp",
+          "title": "В двух шагах от приговора"
+        },
+        {
+          "time": 155.88,
+          "src": "media/slides/ch07_013.webp",
+          "title": "Вопрос Круга 9: согласие или нет"
+        },
+        {
+          "time": 176.76,
+          "src": "media/slides/ch07_014.webp",
+          "title": "Облет Земли и видеосвязь"
+        },
+        {
+          "time": 189.26,
+          "src": "media/slides/ch07_015.webp",
+          "title": "Тяжёлые звонки родным"
+        },
+        {
+          "time": 203.34,
+          "src": "media/slides/ch07_016.webp",
+          "title": "Видеозвонок Бет Йоханссен отцу"
+        },
+        {
+          "time": 218.32,
+          "src": "media/slides/ch07_017.webp",
+          "title": "Тайный протокол командира"
+        },
+        {
+          "time": 233.32,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Выживет только один"
+        },
+        {
+          "time": 252.56,
+          "src": "media/slides/ch07_019.webp",
+          "title": "Страшная цена спасения"
+        },
+        {
+          "time": 262.12,
+          "src": "media/slides/ch07_020.webp",
+          "title": "Без романтического глянца"
+        },
+        {
+          "time": 268.12,
+          "src": "media/slides/ch07_021.webp",
+          "title": "Вопрос Круга 11"
+        },
+        {
+          "time": 288.58,
+          "src": "media/slides/ch07_022.webp",
+          "title": "Старт ракеты «Тайян Шэнь»"
+        },
+        {
+          "time": 293.58,
+          "src": "media/slides/ch07_023.webp",
+          "title": "Стыковка с грузом на орбите"
+        },
+        {
+          "time": 297.0,
+          "src": "media/slides/ch07_024.webp",
+          "title": "Поздравления в Хьюстоне"
+        },
+        {
+          "time": 307.06,
+          "src": "media/slides/ch07_025.webp",
+          "title": "Мрачность Чжу Тао"
+        },
+        {
+          "time": 328.74,
+          "src": "media/slides/ch07_026.webp",
+          "title": "Чистая прибыль для Уотни"
+        },
+        {
+          "time": 334.46,
+          "src": "media/slides/ch07_027.webp",
+          "title": "Парадокс цены одной жизни"
+        },
+        {
+          "time": 339.28,
+          "src": "media/slides/ch07_028.webp",
+          "title": "Вопрос Круга 13"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c09_ch07_0",
+          "shortsCode": "Круг 9",
+          "time": 142.04,
+          "question": "Что делает человека субъектом: согласие с реальностью или способность сказать ей «нет»?",
+          "anchor": "Здесь возникает наш девятый круг вопросов. В двух шагах от…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c11_ch07_1",
+          "shortsCode": "Круг 11",
+          "time": 262.32,
+          "question": "Какую предельную цену готов заплатить человек за верность товарищу — если убрать с подвига романтический глянец?",
+          "anchor": "Это одиннадцатый круг вопросов, который снимает с подвига любой романтический…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c13_ch07_2",
+          "shortsCode": "Круг 13",
+          "time": 334.66,
+          "question": "Почему человечество тратит миллиарды на спасение одного «красивого» героя на Марсе — и проходит мимо тысяч гибнущих на Земле?",
+          "anchor": "Слова Чжу Тао выводят нас к тринадцатому кругу вопросов. Почему…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. Три тысячи двести километров через бурю",
+      "shortTitle": "Три тысячи двести километров через бурю",
+      "duration": 339.28,
+      "audio": "media/chapters/ch08.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "Сборка марсианского дома на колёсах"
+        },
+        {
+          "time": 20.88,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Надувная спальня из полотна"
+        },
+        {
+          "time": 36.56,
+          "src": "media/slides/ch08_003.webp",
+          "title": "Пять подписанных пайков"
+        },
+        {
+          "time": 49.58,
+          "src": "media/slides/ch08_004.webp",
+          "title": "Прощание с жилым модулем"
+        },
+        {
+          "time": 66.08,
+          "src": "media/slides/ch08_005.webp",
+          "title": "Выход в поход на восток"
+        },
+        {
+          "time": 82.66,
+          "src": "media/slides/ch08_006.webp",
+          "title": "Навигация по звёздам и Фобосу"
+        },
+        {
+          "time": 92.94,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Долина Маврт и Земля Аравия"
+        },
+        {
+          "time": 101.02,
+          "src": "media/slides/ch08_008.webp",
+          "title": "Минди читает камни со спутника"
+        },
+        {
+          "time": 113.14,
+          "src": "media/slides/ch08_009.webp",
+          "title": "Гигантская пылевая буря впереди"
+        },
+        {
+          "time": 124.04,
+          "src": "media/slides/ch08_010.webp",
+          "title": "Невозможность предупредить"
+        },
+        {
+          "time": 137.22,
+          "src": "media/slides/ch08_011.webp",
+          "title": "Подъём на гребень кратера Март"
+        },
+        {
+          "time": 158.22,
+          "src": "media/slides/ch08_012.webp",
+          "title": "Два автономных регистратора"
+        },
+        {
+          "time": 184.44,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Выход на чистый свет"
+        },
+        {
+          "time": 190.7,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Соблазн свернуть к «Оппортьюнити»"
+        },
+        {
+          "time": 217.68,
+          "src": "media/slides/ch08_015.webp",
+          "title": "Выбор ехать дальше"
+        },
+        {
+          "time": 228.96,
+          "src": "media/slides/ch08_016.webp",
+          "title": "Вал кратера Скиапарелли"
+        },
+        {
+          "time": 239.68,
+          "src": "media/slides/ch08_017.webp",
+          "title": "Переворот ровера на склоне"
+        },
+        {
+          "time": 254.84,
+          "src": "media/slides/ch08_018.webp",
+          "title": "Три слова камнями"
+        },
+        {
+          "time": 266.34,
+          "src": "media/slides/ch08_019.webp",
+          "title": "Закон Архимеда на склоне"
+        },
+        {
+          "time": 277.92,
+          "src": "media/slides/ch08_020.webp",
+          "title": "Рывок прицепа из ямы"
+        },
+        {
+          "time": 288.48,
+          "src": "media/slides/ch08_021.webp",
+          "title": "Финиш у сияющего конуса MAV"
+        },
+        {
+          "time": 302.98,
+          "src": "media/slides/ch08_022.webp",
+          "title": "Объятия у опоры корабля"
+        },
+        {
+          "time": 323.38,
+          "src": "media/slides/ch08_023.webp",
+          "title": "Последнее испытание впереди"
+        }
+      ],
+      "questions": [],
+      "circles": []
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. «Кабриолет» в космос и возвращение",
+      "shortTitle": "«Кабриолет» в космос и возвращение",
+      "duration": 355.96,
+      "audio": "media/chapters/ch09.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "Снова слышен голос Хьюстона"
+        },
+        {
+          "time": 13.14,
+          "src": "media/slides/ch09_002.webp",
+          "title": "Облегчение корабля на пять тонн"
+        },
+        {
+          "time": 40.28,
+          "src": "media/slides/ch09_003.webp",
+          "title": "Дистанционное управление"
+        },
+        {
+          "time": 48.32,
+          "src": "media/slides/ch09_004.webp",
+          "title": "Кабриолет с мягким верхом"
+        },
+        {
+          "time": 73.74,
+          "src": "media/slides/ch09_005.webp",
+          "title": "Утро старта и прощание"
+        },
+        {
+          "time": 95.48,
+          "src": "media/slides/ch09_006.webp",
+          "title": "Весь мир у экранов"
+        },
+        {
+          "time": 104.08,
+          "src": "media/slides/ch09_007.webp",
+          "title": "Старт с перегрузкой"
+        },
+        {
+          "time": 117.86,
+          "src": "media/slides/ch09_008.webp",
+          "title": "Разрыв брезента в полёте"
+        },
+        {
+          "time": 129.84,
+          "src": "media/slides/ch09_009.webp",
+          "title": "Промах в шестьдесят восемь километров"
+        },
+        {
+          "time": 140.56,
+          "src": "media/slides/ch09_010.webp",
+          "title": "Манёвр командира Льюис"
+        },
+        {
+          "time": 160.18,
+          "src": "media/slides/ch09_011.webp",
+          "title": "Шутка про перчатку"
+        },
+        {
+          "time": 173.06,
+          "src": "media/slides/ch09_012.webp",
+          "title": "Идея сбросить воздух шлюза"
+        },
+        {
+          "time": 184.0,
+          "src": "media/slides/ch09_013.webp",
+          "title": "Бомба Фогеля из сахара"
+        },
+        {
+          "time": 195.22,
+          "src": "media/slides/ch09_014.webp",
+          "title": "Реактивная струя тормозит корабль"
+        },
+        {
+          "time": 207.76,
+          "src": "media/slides/ch09_015.webp",
+          "title": "Прыжок Бека на тросе"
+        },
+        {
+          "time": 218.72,
+          "src": "media/slides/ch09_016.webp",
+          "title": "Встреча после полутора лет"
+        },
+        {
+          "time": 231.7,
+          "src": "media/slides/ch09_017.webp",
+          "title": "Фогель втягивает обоих в шлюз"
+        },
+        {
+          "time": 245.16,
+          "src": "media/slides/ch09_018.webp",
+          "title": "Шесть членов экипажа на борту"
+        },
+        {
+          "time": 252.96,
+          "src": "media/slides/ch09_019.webp",
+          "title": "Синяя папка Тедди"
+        },
+        {
+          "time": 261.64,
+          "src": "media/slides/ch09_020.webp",
+          "title": "Сломанные рёбра и молчание"
+        },
+        {
+          "time": 278.46,
+          "src": "media/slides/ch09_021.webp",
+          "title": "Итог на шестьсот восемьдесят седьмой день"
+        },
+        {
+          "time": 298.94,
+          "src": "media/slides/ch09_022.webp",
+          "title": "Вырезанный земной эпилог"
+        },
+        {
+          "time": 311.28,
+          "src": "media/slides/ch09_023.webp",
+          "title": "Вопрос Круга 12: на чём держится мир"
+        },
+        {
+          "time": 334.62,
+          "src": "media/slides/ch09_024.webp",
+          "title": "Вопрос Круга 14: остаться прежним"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c12_ch09_0",
+          "shortsCode": "Круг 12",
+          "time": 311.48,
+          "question": "Что больше твоей жизни — и на чём держится человек, если в его мире нет Бога?",
+          "anchor": "Здесь мы подходим к кругу номер двенадцать. В светском, инженерном…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c14_ch09_1",
+          "shortsCode": "Круг 14",
+          "time": 334.82,
+          "question": "Достаточно ли в тяжёлом испытании «выдержать удар и остаться прежним» — или настоящее испытание должно что-то в человеке переплавить?",
+          "anchor": "И рядом — круг номер четырнадцать. За пятьсот сорок три…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. После книги: как устроен этот прибор и что сделал фильм",
+      "shortTitle": "После книги: как устроен этот прибор и что сделал фильм",
+      "duration": 351.94,
+      "audio": "media/chapters/ch10.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Роман как точный прибор"
+        },
+        {
+          "time": 16.42,
+          "src": "media/slides/ch10_002.webp",
+          "title": "Формулы и расчёты"
+        },
+        {
+          "time": 30.58,
+          "src": "media/slides/ch10_003.webp",
+          "title": "Чтение за одну ночь"
+        },
+        {
+          "time": 46.88,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Честный договор с физикой"
+        },
+        {
+          "time": 69.62,
+          "src": "media/slides/ch10_005.webp",
+          "title": "Ритм: попытка, поломка, задача"
+        },
+        {
+          "time": 86.34,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Раскол читателей об одиночестве"
+        },
+        {
+          "time": 104.77,
+          "src": "media/slides/ch10_007.webp",
+          "title": "Тонкая подушка одиночества"
+        },
+        {
+          "time": 133.76,
+          "src": "media/slides/ch10_008.webp",
+          "title": "Вопрос Круга 15"
+        },
+        {
+          "time": 155.96,
+          "src": "media/slides/ch10_009.webp",
+          "title": "Форма ретроспективного дневника"
+        },
+        {
+          "time": 187.66,
+          "src": "media/slides/ch10_010.webp",
+          "title": "Взлом формы в четырнадцатой главе"
+        },
+        {
+          "time": 213.18,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Дневники реальных астронавтов"
+        },
+        {
+          "time": 230.7,
+          "src": "media/slides/ch10_012.webp",
+          "title": "Вопрос Круга 16: жанр рассказа"
+        },
+        {
+          "time": 249.14,
+          "src": "media/slides/ch10_013.webp",
+          "title": "Отражение книги на экране"
+        },
+        {
+          "time": 267.64,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Вырезанная дорога и буря"
+        },
+        {
+          "time": 288.84,
+          "src": "media/slides/ch10_015.webp",
+          "title": "Трюк вместо честной физики"
+        },
+        {
+          "time": 303.58,
+          "src": "media/slides/ch10_016.webp",
+          "title": "Живое человеческое лицо боли"
+        },
+        {
+          "time": 321.14,
+          "src": "media/slides/ch10_017.webp",
+          "title": "Лекция будущим астронавтам"
+        },
+        {
+          "time": 334.73,
+          "src": "media/slides/ch10_018.webp",
+          "title": "Вопрос Круга 17: оригинал и копия"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c15_ch10_0",
+          "shortsCode": "Круг 15",
+          "time": 133.96,
+          "question": "Почему мы глотаем 400 страниц расчётов и перечитываем книгу, зная финал, — и почему «подушка одиночества» срабатывает не у всех?",
+          "anchor": "Это круг номер пятнадцать. Как сухой инженерный задачник превращается в…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c16_ch10_1",
+          "shortsCode": "Круг 16",
+          "time": 230.9,
+          "question": "Меняет ли нашу устойчивость сам способ, которым мы рассказываем себе историю своей беды — «в прямом эфире паники» или «инженерным отчётом задним числом»?",
+          "anchor": "Отсюда возникает круг номер шестнадцать. Меняет ли нашу собственную устойчивость…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c17_ch10_2",
+          "shortsCode": "Круг 17",
+          "time": 334.93,
+          "question": "Что потерял и что выиграл фильм 2015 года — и зачем Голливуду понадобился трюк «Железного человека»?",
+          "anchor": "И это круг номер семнадцать. Почему копия на экране теряет…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. После книги: наука об изоляции и практика",
+      "shortTitle": "После книги: наука об изоляции и практика",
+      "duration": 344.54,
+      "audio": "media/chapters/ch11.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Сверка с наукой о психике"
+        },
+        {
+          "time": 15.8,
+          "src": "media/slides/ch11_002.webp",
+          "title": "Пятьсот сорок три сола один"
+        },
+        {
+          "time": 34.56,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Антарктида, орбита и Марс-500"
+        },
+        {
+          "time": 46.38,
+          "src": "media/slides/ch11_004.webp",
+          "title": "Миф третьего квартала"
+        },
+        {
+          "time": 71.52,
+          "src": "media/slides/ch11_005.webp",
+          "title": "Рабочие приёмы устойчивости"
+        },
+        {
+          "time": 92.14,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Неучтённая цена устойчивости"
+        },
+        {
+          "time": 101.68,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Расстройства сна и биоритмы"
+        },
+        {
+          "time": 121.74,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Предел самоконтроля"
+        },
+        {
+          "time": 136.88,
+          "src": "media/slides/ch11_009.webp",
+          "title": "Феномен ощущаемого присутствия"
+        },
+        {
+          "time": 160.78,
+          "src": "media/slides/ch11_010.webp",
+          "title": "Вопрос Круга 18: запас прочности"
+        },
+        {
+          "time": 187.24,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Перенос опоры в свою жизнь"
+        },
+        {
+          "time": 201.88,
+          "src": "media/slides/ch11_012.webp",
+          "title": "Четыре задания на две недели"
+        },
+        {
+          "time": 206.62,
+          "src": "media/slides/ch11_013.webp",
+          "title": "Задание 1: таблица трёх реакций"
+        },
+        {
+          "time": 237.8,
+          "src": "media/slides/ch11_014.webp",
+          "title": "Задание 2: компас самоуважения"
+        },
+        {
+          "time": 258.08,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Задание 3: метод отсечения"
+        },
+        {
+          "time": 277.62,
+          "src": "media/slides/ch11_016.webp",
+          "title": "Задание 4: инженерный отчёт"
+        },
+        {
+          "time": 298.94,
+          "src": "media/slides/ch11_017.webp",
+          "title": "Круг практики"
+        },
+        {
+          "time": 321.64,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Возвращение и выбор шага"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c18_ch11_0",
+          "shortsCode": "Круг 18",
+          "time": 160.98,
+          "question": "Что на самом деле происходит с психикой человека в изоляции — где Вейер прав, а где идеализировал реальность?",
+          "anchor": "Здесь звучит круг номер восемнадцать. Если устойчивость в изоляции …",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c19_ch11_1",
+          "shortsCode": "Круг 19",
+          "time": 299.14,
+          "question": "Практика: как проверить свою картину мира и найти собственную опору?",
+          "anchor": "И это наш финальный, девятнадцатый круг — круг практики. Какие…",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    }
+  ]
+}
